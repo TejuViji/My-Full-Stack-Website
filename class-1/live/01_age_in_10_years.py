@@ -10,4 +10,9 @@
 # ------------------------------------------------------------
 # Write your code below this line
 
+#Python Version 3.15.0
+
+name = input("Your name? ")
+location = input("Where are you from? ")
+print("Hello", name , "from", location +"!")
 
