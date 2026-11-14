@@ -29,6 +29,21 @@ from fastapi import FastAPI
 
 app = FastAPI()
 
+def c_to_f(celsius):
+    return celsius * 9 / 5 + 32
+
+@app.get("/temperature")
+def temperature(celsius: float):
+    fahrenheit = c_to_f(celsius)
+    if celsius > 30:
+        feeling = "Hot"
+    elif celsius < 10:
+        feeling = "Cold"
+    else:
+        feeling = "Nice"
+    return {"celsius": celsius, "fahrenheit": fahrenheit, "feeling": feeling}
+
+
 # POSTMAN: once you write the routes, call them (fastapi dev <this file> must be running):
 #   GET    http://127.0.0.1:8000/temperature?celsius=35
 #   GET    http://127.0.0.1:8000/temperature?celsius=20

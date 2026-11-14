@@ -40,6 +40,28 @@ notes = [
     {"id": 2, "title": "Study plan", "text": "FastAPI on Saturday"},
 ]
 
+class NoteIn(BaseModel):
+    title: str
+    text: str
+
+@app.post("/notes")
+def add_note(note: NoteIn):
+    next_id = notes[-1]["id"] + 1 if notes else 1
+    new_note = {"id": next_id, "title": note.title, "text": note.text}
+    notes.append(new_note)
+    return new_note
+
+@app.get("/notes")
+def get_notes():
+    return notes
+
+@app.delete("/notes/{note_id}")
+def delete_note(note_id: int):
+    for i in range(len(notes)):
+        if notes[i]["id"] == note_id:
+            notes.remove(notes[i])
+            return {"deleted": note_id}
+
 # POSTMAN: once you write the routes, call them (fastapi dev <this file> must be running):
 #   GET    http://127.0.0.1:8000/notes
 #   POST   http://127.0.0.1:8000/notes

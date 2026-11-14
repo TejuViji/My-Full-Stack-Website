@@ -32,6 +32,19 @@ from fastapi import FastAPI
 
 app = FastAPI()
 
+def is_even(n):
+    return n % 2 == 0
+
+@app.get("/is-even/{n}")
+def even(n: int):
+    return {"n": n, "even": is_even(n)}
+
+@app.get("/evens/{limit}")
+def even_list(limit: int):
+    evens = [i for i in range(1, limit + 1) if is_even(i)]
+    return {"limit":limit, "evens": evens}
+
+
 # POSTMAN: once you write the routes, call them (fastapi dev <this file> must be running):
 #   GET    http://127.0.0.1:8000/is-even/4
 #   GET    http://127.0.0.1:8000/evens/10
