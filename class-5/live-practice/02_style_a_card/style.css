@@ -2,7 +2,7 @@
 
 body {
   font-family: system-ui, sans-serif;
-  background: #e8eef6;          /* CHANGE ME: page background colour */
+  background: #94c2ff;          /* CHANGE ME: page background colour */
 }
 
 .row {
@@ -20,7 +20,7 @@ body {
 
 h3 {
   margin-top: 0;
-  color: #1f2933;               /* CHANGE ME: heading colour */
+  color: #fdfdfd;               /* CHANGE ME: heading colour */
   font-size: 20px;              /* CHANGE ME: heading size */
 }
 
