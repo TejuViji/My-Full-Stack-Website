@@ -1,0 +1,61 @@
+PROJECT CONTEXT
+Last updated: after prompt 4. The first version of the website is built.
+
+WHAT WE ARE BUILDING
+A portfolio website for me, Faisal K. I want one link that I can send to a hiring
+manager, so they can see who I am, what I have done, and download my resume.
+
+WHAT I ASKED FOR
+- My photo at the top with my name and a short description
+- About me, skills, experience and education, projects, and a way to contact me
+- A download resume button, because managers will want it
+- It must look good on a phone
+- Also dark mode, cool animations, smooth transitions and a changing cursor
+- Maybe later a blog or a contact form
+- Take everything about me from my CV, make nothing up, and never show my phone
+  number or home address
+
+WHAT WE DECIDED
+First version (docs/MVP.md): top menu, photo and about me, resume download,
+skills, experience and education, projects, contact, phone layout.
+We keep it small so it is good to start with and quick to build.
+Later: version 2 is animations, transitions and the changing cursor. Version 3 is
+dark mode and a project filter. The blog and contact form come after that.
+
+HOW IT IS BUILT (docs/BUILD.md)
+- Runs in the browser on laptop and phone, on Mac and Windows. No server.
+- React with Vite, plain JavaScript, npm. Only react-icons as an extra package.
+- Each part of the page in its own file, all my text in src/data.js
+- The resume button downloads public/resume.pdf
+- Comments above every function and at each important place
+- Tests with Vitest 5
+- A README, a clean look, one blue colour
+
+PROGRESS
+Done  Prompt 0: started this context file
+Done  Prompt 1: wrote docs/APP.md from my story
+Done  Prompt 2: wrote docs/MVP.md
+Done  Prompt 3: wrote docs/BUILD.md
+Done  Prompt 4: built the website. The 5 tests pass and the build works.
+
+FILES
+docs/cv.pdf        my CV (this sample uses docs/cv.sample.pdf)
+docs/APP.md        the whole website and every feature
+docs/MVP.md        what we build first, and what comes later
+docs/BUILD.md      how we build it
+docs/context.txt   this memory file
+index.html, src/   the website
+public/resume.pdf  the resume visitors download
+README.md          how to run it
+
+HOW TO RUN IT
+npm install, then npm run dev. Tests: npm test.
+
+WHAT COMES NEXT
+1. Check the website against docs/BUILD.md (prompt 5)
+2. Save the work with a commit
+3. Version 2: animations, transitions and the changing cursor (prompt 7)
+
+OPEN QUESTIONS
+The CV is a sample. Replace the [bracketed] parts with real companies, years,
+degree and links.

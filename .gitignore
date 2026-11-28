@@ -4,3 +4,8 @@ local/
 
 # npm downloads (recreate with npm install)
 node_modules/
+
+.vscode/
+
+# React build output (recreate with npm run build)
+dist/

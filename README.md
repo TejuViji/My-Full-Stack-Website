@@ -95,6 +95,20 @@ No extra setup is needed. Chrome (or Edge) and VS Code from Class 1 are enough.
 
 Open a page with `open index.html` (Mac) or `start index.html` (Windows). Open DevTools to see errors in the Console.
 
+## Class 6: Build an app with AI
+
+**What we cover:** a short, hands-on class where we build a **portfolio website** with AI. We set up AI tools in VS Code (GitHub Copilot, Claude Code, Cline), give the AI a CV and short prompts, write it down in a `docs` folder (the app, the MVP, then what to build and how), keep a `docs/context.txt` memory, and, once the document is clear, have the AI build it in React. We then check, fix and save it.
+
+Before class, check that `node --version` shows 22.12 or newer, update VS Code, sign in to GitHub and have your CV ready as a PDF.
+
+**What is in the `class-6` folder**
+
+| Folder | What it is |
+|--------|------------|
+| [`docs/`](class-6/docs) | Class slides |
+| [`example/my-portfolio/`](class-6/example/my-portfolio) | A finished sample to refer to: `docs/context.txt`, the three documents, a sample CV and the working portfolio website. In that folder run `npm install`, then `npm run dev`. |
+| [`homework/`](class-6/homework) | Rebuild your Class 5 Linktree clone page in React with AI, the same way: three documents and a `docs/context.txt`. |
+
 ---
 
 ## What you need
