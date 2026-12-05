@@ -1,0 +1,25 @@
+export const portfolioData = {
+  navigation: [
+    { label: "Skills", href: "#skills" },
+    { label: "Experience", href: "#experience" },
+    { label: "Projects", href: "#projects" },
+    { label: "Contact", href: "#contact" },
+  ],
+  name: "Faisal K",
+  headline: "AI engineer and full-stack developer",
+  introduction:
+    "A full-stack developer who likes building web apps and AI features. Enjoys turning ideas into something people can use and explaining how work functions.",
+  profileImage: null,
+  resumeFile: "/resume.pdf",
+  skillsHeading: "Skills",
+  skills: ["Python", "FastAPI", "JavaScript", "React", "HTML", "CSS", "Git"],
+  experienceHeading: "Experience",
+  experience: [],
+  educationHeading: "Education",
+  education: [],
+  projectsHeading: "Projects",
+  projects: [],
+  contactHeading: "Contact",
+  contact: [],
+  footerText: "Faisal K",
+};

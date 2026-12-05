@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Linktree clone page",
+    "description": "A Linktree clone page built with HTML, CSS and JavaScript.",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "url": "https://github.com/your-name"
+  },
+  {
+    "id": 2,
+    "name": "To-do API",
+    "description": "A small FastAPI backend that lists, adds and deletes tasks.",
+    "technologies": ["Python", "FastAPI"],
+    "url": "https://github.com/your-name"
+  },
+  {
+    "id": 3,
+    "name": "Portfolio website",
+    "description": "This website: built with AI from a clear build document.",
+    "technologies": ["React", "JavaScript", "CSS"]
+  }
+]
