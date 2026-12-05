@@ -109,6 +109,19 @@ Before class, check that `node --version` shows 22.12 or newer, update VS Code, 
 | [`example/my-portfolio/`](class-6/example/my-portfolio) | A finished sample to refer to: `docs/context.txt`, the three documents, a sample CV and the working portfolio website. In that folder run `npm install`, then `npm run dev`. |
 | [`homework/`](class-6/homework) | Rebuild your Class 5 Linktree clone page in React with AI, the same way: three documents and a `docs/context.txt`. |
 
+## Class 7: React, explained with your portfolio
+
+**What we cover:** the core ideas of React, shown in the portfolio the AI built in Class 6: client-side rendering and what runs in the browser (state, routing, data), the project folders, how React starts, JSX and what it turns into, components with `import` and `export`, props, events and forms, state, `useEffect`, styling and npm packages. The code itself is explained in the project.
+
+Start with [`class-7/README.md`](class-7/README.md): each slide, with links to where it is used in the portfolio.
+
+**What is in the `class-7` folder**
+
+| Folder | What it is |
+|--------|------------|
+| [`docs/`](class-7/docs) | Class slides. Every slide shows real code from the example and the file it comes from. |
+| [`example/my-portfolio/`](class-7/example/my-portfolio) | The Class 6 portfolio, grown so that every topic is in it. Each place is marked with a `React topic:` comment, and its README has a table of where each topic is. In that folder run `npm install`, then `npm run dev`. |
+
 ---
 
 ## What you need

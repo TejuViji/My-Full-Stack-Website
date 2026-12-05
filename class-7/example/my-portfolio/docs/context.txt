@@ -1,0 +1,98 @@
+Portfolio project context
+
+Last updated: 2026-11-28
+
+Current location
+- Repository: ccunnect-tech/BFA
+- Working directory: /Users/faisal/projects/work/canada-freelancing/BFA/class-6/portfolio
+- Memory file: docs/context.txt
+
+What we are doing
+- Planning and building a personal portfolio website.
+- Before this request, no previous project state was available in docs/context.txt.
+- The portfolio requirements and page structure are documented in docs/APP.md.
+- This file is the shared handoff memory for future chats and AI tools.
+
+Decisions
+- All project documents and memory/context files belong inside the docs folder.
+- This memory file is docs/context.txt.
+- The application specification lives in docs/APP.md.
+- The first implementation scope is documented in docs/MVP.md.
+- The technical build specification is documented in docs/BUILD.md.
+- No code has been written for the portfolio yet.
+- CV-derived and personal content must be factual; no details should be invented.
+- The phone number and home address must not be shown publicly.
+- A downloadable public resume is required.
+- The broader product document includes dark mode and animations, but those features and the custom cursor are deferred from the first implementation according to docs/MVP.md and docs/BUILD.md.
+- Future blog and contact form features are explicitly deferred.
+- The website will be built with React, Vite, plain JavaScript, npm, and react-icons only for icons.
+- No server or database is included.
+- Every page area will be a separate React component/file.
+- All visible site text will be centralized in src/data/portfolioData.js.
+- The resume will be served by public/resume.pdf.
+- Every function in the implementation must have a short comment above it, and important steps will have short inline comments.
+- Vitest 5 will be used for a small focused test suite.
+- A README will explain setup and usage on macOS and Windows.
+- The MVP visual direction is clean, single-blue-accent, spacious, and free of animations and dark mode.
+- For the initial build, animations, transitions, custom cursor behavior, and dark mode are deferred.
+- The MVP uses a simple light-theme layout and includes navigation, hero/photo/name/description, resume download, skills, experience, education, projects, contact links, and footer.
+- Blog and contact form remain much later additions.
+- Update docs/context.txt after completed work with:
+  - what was discussed,
+  - what is being built,
+  - decisions made,
+  - and the next step.
+- Do not record passwords or private details in docs/context.txt.
+
+Conversation summary
+- The user asked to remember the project and save the conversation context inside docs/context.txt.
+- The file did not exist, so it was created.
+- The user requested a documentation-only portfolio application plan with no implementation code.
+- docs/APP.md was created with goals, page structure, privacy requirements, design and interaction direction, responsive/accessibility/performance requirements, future features, needed assets, and acceptance criteria.
+- docs/MVP.md was created with the small first-release scope, responsive and accessibility requirements, later-version roadmap, and completion checklist.
+- docs/BUILD.md was created with the React/Vite/plain-JavaScript build decisions, folder structure, component responsibilities, content rules, comments, styling, Vitest 5 testing, README requirements, build order, and feature checks.
+- The same portfolio requirements were confirmed again on 2026-11-28; the existing docs/APP.md already reflects them.
+- The requested docs/cv.pdf could not be found in the portfolio directory or elsewhere in the repository search.
+- Example CV/resume PDFs found in another class project were not used because they may belong to another project.
+- On 2026-11-28, docs/cv.pdf was found and checked. It identifies itself as a "SAMPLE CV for class. Replace it with your own" and contains placeholder employer, experience, education, email, GitHub, and LinkedIn values.
+- No sample CV details are approved for public use until the CV is replaced and confirmed.
+
+Current status
+- Planning documentation is complete.
+- The MVP scope is approved in docs/MVP.md.
+- The React/Vite implementation is complete at the project root.
+- The public resume is available at public/resume.pdf.
+- docs/cv.pdf is ignored by Git.
+- Vitest 5 tests pass: 4 tests.
+- The Vite production build passes.
+- Memory setup is complete.
+- The CV is still a sample with placeholders and is not approved for public portfolio content.
+- The implementation currently uses only non-placeholder CV fields: the name, headline, skills, and a short description.
+- Experience, education, projects, and public contact links are intentionally empty placeholders until the real CV and approved assets are supplied.
+- No portrait photo was available, so the hero uses an initial fallback rather than a fabricated photo.
+- Needed assets include the owner's real CV, portrait photo, project screenshots/links, approved profile links, and public email or contact method.
+
+Next
+- Replace docs/cv.pdf with the owner's real CV and remove sample/placeholder text.
+- Verify the real CV details before adding them to src/data/portfolioData.js.
+- Confirm the portrait, project assets, public contact options, and profile links.
+- Add the approved portrait and project assets to public/ and public/projects/.
+- Replace the empty experience, education, project, and contact arrays with verified data.
+- Re-run npm test and npm run build after content updates.
+- Update this file after implementation steps are completed.
+
+Class 7 update (2026-12-05)
+- This copy lives in class-7/example/my-portfolio and is used to explain React.
+- Added on purpose, so that every React topic appears in real code: props from App,
+  a shared Section frame with children, a reusable TimelineCard and ProjectCard,
+  projects loaded with fetch from public/data/projects.json with a technology filter,
+  a "Say hello" form (controlled inputs, opens the email app), a remembered light/dark
+  theme with Context, a scroll progress bar (custom hook), and Escape closes the menu.
+- The dark theme and contact form were "later" items in docs/MVP.md; they are brought
+  forward here for teaching.
+- The sample CV values fill src/data/portfolioData.js. Replace them with your own.
+- Every place is marked with a "React topic:" comment. README.md has the topic map.
+- Tests: 7 pass. The build passes.
+
+Next
+- Replace the sample values with your real CV details.
